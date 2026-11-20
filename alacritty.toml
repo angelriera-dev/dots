@@ -1,0 +1,19 @@
+
+[window]
+# Márgenes internos entre el borde de la ventana y el contenido
+padding = { x = 18, y = 12 }
+
+# Transparencia: 1.0 = opaco, 0.0 = invisible
+opacity = 0.75
+
+# Opcional: evita que la ventana tenga bordes del sistema
+decorations = "Full"
+
+[colors.primary]
+# Fondo oscuro con transparencia visual
+#background = "#111827"
+foreground = "#E5E7EB"
+
+[colors.cursor]
+text = "#111827"
+cursor = "#E5E7EB"
