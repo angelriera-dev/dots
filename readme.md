@@ -2,11 +2,10 @@
 
 
 
-- Screen save
-
-yay -S gluqlo-git
 
 
+## Configuracion visual
 
+https://www.nerdfonts.com/cheat-sheet
 
 
