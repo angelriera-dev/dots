@@ -2,6 +2,7 @@
 
 ## dev Area
 sudo pacman -Syu base-devel git curl 7zip github-cli
+sudo pacman -S bluez bluez-utils blueman
 
 sudo pacman -S nodejs pnpm go
 
